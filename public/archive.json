@@ -1,15 +1,15 @@
 [
   {
+    "id": "se-ai-50857-does-training-on-a-large-amount-of-ai-generated-material-cause-model-col",
+    "title": "Does training on a large amount of AI-generated material cause \"model collapse\"?",
+    "path": "posts/se-ai-50857-does-training-on-a-large-amount-of-ai-generated-material-cause-model-col.md",
+    "curated_at": "2026-11-29T07:27:26.062441+00:00"
+  },
+  {
     "id": "se-ai-50854-are-prngs-used-for-weight-initialization-during-model-training",
     "title": "Are PRNGs used for weight initialization during model training?",
     "path": "posts/se-ai-50854-are-prngs-used-for-weight-initialization-during-model-training.md",
     "curated_at": "2026-11-28T07:48:47.066643+00:00"
-  },
-  {
-    "id": "se-ai-50857-does-training-on-a-large-amount-of-ai-generated-material-cause-model-col",
-    "title": "Does training on a large amount of AI-generated material cause \"model collapse\"?",
-    "path": "posts/se-ai-50857-does-training-on-a-large-amount-of-ai-generated-material-cause-model-col.md",
-    "curated_at": "2026-11-28T07:48:46.957112+00:00"
   },
   {
     "id": "se-ai-50853-can-image-style-transfer-be-performed-with-k-nearest-neighbours",

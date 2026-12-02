@@ -1,5 +1,23 @@
 [
   {
+    "id": "se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss",
+    "title": "What does it mean when validation loss starts rising while training loss keeps falling?",
+    "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md",
+    "curated_at": "2026-12-02T21:37:10.687544+00:00"
+  },
+  {
+    "id": "se-ai-50878-how-do-large-language-models-decide-which-sources-to-cite-in-ai-generate",
+    "title": "How do large language models decide which sources to cite in AI-generated search answers?",
+    "path": "posts/se-ai-50878-how-do-large-language-models-decide-which-sources-to-cite-in-ai-generate.md",
+    "curated_at": "2026-12-02T21:37:10.554145+00:00"
+  },
+  {
+    "id": "se-genai-2997-why-ollama-takes-a-long-time-to-generate-a-response-after-a-long-wait",
+    "title": "Why ollama takes a long time to generate a response after a long wait?",
+    "path": "posts/se-genai-2997-why-ollama-takes-a-long-time-to-generate-a-response-after-a-long-wait.md",
+    "curated_at": "2026-12-02T21:37:10.286224+00:00"
+  },
+  {
     "id": "se-ai-50857-does-training-on-a-large-amount-of-ai-generated-material-cause-model-col",
     "title": "Does training on a large amount of AI-generated material cause \"model collapse\"?",
     "path": "posts/se-ai-50857-does-training-on-a-large-amount-of-ai-generated-material-cause-model-col.md",

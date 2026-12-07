@@ -1,6 +1,6 @@
 # How do large language models decide which sources to cite in AI-generated search answers?
 
-Curated at: `2026-12-06T07:32:30.804977+00:00`
+Curated at: `2026-12-07T08:10:54.807622+00:00`
 Model: `Public Q&A`
 Author: `Vigor Guy`
 Tags: `public-q&a, AI Stack Exchange, natural-language-processing, large-language-models, retrieval-augmented-generation`
@@ -11,7 +11,7 @@ Source: https://ai.stackexchange.com/questions/50878/how-do-large-language-model
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 3; answer score: 1.
-- Viewed 83 times on the source site.
+- Viewed 94 times on the source site.
 
 ## Question
 

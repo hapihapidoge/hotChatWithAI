@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T10:55:41.345261+00:00",
+  "generated_at": "2026-12-09T11:21:45.804351+00:00",
   "summary": {
-    "items": 79,
+    "items": 80,
     "tags": [
       "AI Stack Exchange",
       "GenAI Stack Exchange",
@@ -43,10 +43,12 @@
       "genai-ecosystem",
       "github-copilot",
       "google",
+      "gpu",
       "gradient",
       "gradient-boosting",
       "graphic-card",
       "hallucination",
+      "hardware",
       "history",
       "hyper-parameters",
       "image-generation",
@@ -126,6 +128,32 @@
   },
   "featured": [
     {
+      "id": "se-ai-50890-why-is-gpu-used-over-tpu",
+      "title": "Why is GPU used over TPU",
+      "question": "I recently read about a new TPU developed by Google, and I was wondering why TPUs are not as widely used as GPUs if they are designed specifically for AI training. By the way, TPUs are tensor processing units, while GPUs are graphics processing units.",
+      "answer": "Likely the biggest reason is availability. The only TPUs you can buy outside of Google are the small Coral style edge TPU devices for embedded work. Unless you are inside of Google or one of a very few hyperscale providers they will sell superpod TPUs to, you simply cannot get them, whether you are a corporate user, researcher, or individual. Your best option is to make use of the Google research cloud or pay for use in the cloud. This makes GPUs far more accessible since you can actually purchase them, even if they are currently more expensive than they ought to be.",
+      "summary": "Likely the biggest reason is availability. The only TPUs you can buy outside of Google are the small Coral style edge TPU devices for embedded work. Unless you are inside of Google or one of a very few hyperscale provid...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "training",
+        "gpu",
+        "hardware",
+        "tpu"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "David Hoelzer",
+      "source_url": "https://ai.stackexchange.com/questions/50890/why-is-gpu-used-over-tpu",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 1; answer score: 1.",
+        "Viewed 36 times on the source site."
+      ],
+      "created_at": "2026-12-07T23:23:03+00:00",
+      "curated_at": "2026-12-09T11:21:45.270931+00:00",
+      "path": "posts/se-ai-50890-why-is-gpu-used-over-tpu.md"
+    },
+    {
       "id": "se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss",
       "title": "What does it mean when validation loss starts rising while training loss keeps falling?",
       "question": "I am a beginner training a small neural network, and I am watching the training loss and the validation loss as it learns. At first both losses go down together, but after a while the training loss keeps falling while the validation loss starts to rise again. I have read that this is a sign of overfitting, but I am not sure I really understand what is happening inside the model. Why would the model keep getting better on the training data while getting worse on new data? What should I do when I see this pattern — stop training, change something about the model, or get more data?",
@@ -143,10 +171,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 42 times on the source site."
+        "Viewed 45 times on the source site."
       ],
       "created_at": "2026-11-30T04:03:36+00:00",
-      "curated_at": "2026-12-08T10:55:40.595678+00:00",
+      "curated_at": "2026-12-09T11:21:45.202301+00:00",
       "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md"
     },
     {
@@ -168,10 +196,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 3; answer score: 1.",
-        "Viewed 107 times on the source site."
+        "Viewed 116 times on the source site."
       ],
       "created_at": "2026-11-27T08:45:27+00:00",
-      "curated_at": "2026-12-08T10:55:40.402990+00:00",
+      "curated_at": "2026-12-09T11:21:45.123573+00:00",
       "path": "posts/se-ai-50878-how-do-large-language-models-decide-which-sources-to-cite-in-ai-generate.md"
     },
     {
@@ -246,34 +274,35 @@
       "created_at": "2026-11-14T14:31:03+00:00",
       "curated_at": "2026-11-28T07:48:47.066643+00:00",
       "path": "posts/se-ai-50854-are-prngs-used-for-weight-initialization-during-model-training.md"
-    },
-    {
-      "id": "se-ai-50853-can-image-style-transfer-be-performed-with-k-nearest-neighbours",
-      "title": "Can image style transfer be performed with k-nearest neighbours?",
-      "question": "Can image style transfer be performed with k-nearest neighbours, using a set of multiple reference images in a RAG-like architecture and an input image, without specific finetuning on particular styles?",
-      "answer": "Yes it can! Here is an approach on this topic from 2022: \"Neural Neighbor Style Transfer\" https://arxiv.org/pdf/2203.13215 And a more recent work building off of it: \"Image Realism Enhancement Method Based on Improved Neural Neighbor Style Transfer\" https://ieeexplore.ieee.org/document/10865483 Related to the idea of Nearest Neighbors, this work uses neighbors to form a graph and apply a GNN, and is also very related: \"Learning Graph Neural Networks for Image Style Transfer\" https://link.springer.com/chapter/10.1007/978-3-031-20071-7_7",
-      "summary": "Yes it can! Here is an approach on this topic from 2022: \"Neural Neighbor Style Transfer\" https://arxiv.org/pdf/2203.13215 And a more recent work building off of it: \"Image Realism Enhancement Method Based on Improved N...",
-      "tags": [
-        "public-q&a",
-        "AI Stack Exchange",
-        "style-transfer",
-        "k-nearest-neighbors"
-      ],
-      "model": "Public Q&A",
-      "author_alias": "chessprogrammer",
-      "source_url": "https://ai.stackexchange.com/questions/50853/can-image-style-transfer-be-performed-with-k-nearest-neighbours",
-      "quality_signals": [
-        "Public Q&A from AI Stack Exchange.",
-        "Question score: 1; answer score: 1.",
-        "The answer was accepted by the question author.",
-        "Viewed 52 times on the source site."
-      ],
-      "created_at": "2026-11-13T23:18:19+00:00",
-      "curated_at": "2026-11-27T08:33:05.608370+00:00",
-      "path": "posts/se-ai-50853-can-image-style-transfer-be-performed-with-k-nearest-neighbours.md"
     }
   ],
   "entries": [
+    {
+      "id": "se-ai-50890-why-is-gpu-used-over-tpu",
+      "title": "Why is GPU used over TPU",
+      "question": "I recently read about a new TPU developed by Google, and I was wondering why TPUs are not as widely used as GPUs if they are designed specifically for AI training. By the way, TPUs are tensor processing units, while GPUs are graphics processing units.",
+      "answer": "Likely the biggest reason is availability. The only TPUs you can buy outside of Google are the small Coral style edge TPU devices for embedded work. Unless you are inside of Google or one of a very few hyperscale providers they will sell superpod TPUs to, you simply cannot get them, whether you are a corporate user, researcher, or individual. Your best option is to make use of the Google research cloud or pay for use in the cloud. This makes GPUs far more accessible since you can actually purchase them, even if they are currently more expensive than they ought to be.",
+      "summary": "Likely the biggest reason is availability. The only TPUs you can buy outside of Google are the small Coral style edge TPU devices for embedded work. Unless you are inside of Google or one of a very few hyperscale provid...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "training",
+        "gpu",
+        "hardware",
+        "tpu"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "David Hoelzer",
+      "source_url": "https://ai.stackexchange.com/questions/50890/why-is-gpu-used-over-tpu",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 1; answer score: 1.",
+        "Viewed 36 times on the source site."
+      ],
+      "created_at": "2026-12-07T23:23:03+00:00",
+      "curated_at": "2026-12-09T11:21:45.270931+00:00",
+      "path": "posts/se-ai-50890-why-is-gpu-used-over-tpu.md"
+    },
     {
       "id": "se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss",
       "title": "What does it mean when validation loss starts rising while training loss keeps falling?",
@@ -292,10 +321,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 42 times on the source site."
+        "Viewed 45 times on the source site."
       ],
       "created_at": "2026-11-30T04:03:36+00:00",
-      "curated_at": "2026-12-08T10:55:40.595678+00:00",
+      "curated_at": "2026-12-09T11:21:45.202301+00:00",
       "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md"
     },
     {
@@ -317,10 +346,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 3; answer score: 1.",
-        "Viewed 107 times on the source site."
+        "Viewed 116 times on the source site."
       ],
       "created_at": "2026-11-27T08:45:27+00:00",
-      "curated_at": "2026-12-08T10:55:40.402990+00:00",
+      "curated_at": "2026-12-09T11:21:45.123573+00:00",
       "path": "posts/se-ai-50878-how-do-large-language-models-decide-which-sources-to-cite-in-ai-generate.md"
     },
     {

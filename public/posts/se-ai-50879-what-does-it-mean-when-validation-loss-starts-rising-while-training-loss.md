@@ -1,6 +1,6 @@
 # What does it mean when validation loss starts rising while training loss keeps falling?
 
-Curated at: `2026-12-10T14:28:20.644294+00:00`
+Curated at: `2026-12-11T15:05:35.540374+00:00`
 Model: `Public Q&A`
 Author: `chessprogrammer`
 Tags: `public-q&a, AI Stack Exchange, neural-networks, overfitting`
@@ -11,7 +11,7 @@ Source: https://ai.stackexchange.com/questions/50879/what-does-it-mean-when-vali
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 1; answer score: 1.
-- Viewed 49 times on the source site.
+- Viewed 50 times on the source site.
 
 ## Question
 

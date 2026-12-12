@@ -3,25 +3,31 @@
     "id": "se-stackoverflow-80022542-how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders",
     "title": "How to feed PDF parsed JSON files to langchain document loaders?",
     "path": "posts/se-stackoverflow-80022542-how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders.md",
-    "curated_at": "2026-12-11T15:05:36.573676+00:00"
+    "curated_at": "2026-12-12T14:47:45.393319+00:00"
+  },
+  {
+    "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",
+    "title": "What do the source and target training data sets for code completion models look like?",
+    "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md",
+    "curated_at": "2026-12-12T14:47:44.767896+00:00"
   },
   {
     "id": "se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder",
     "title": "What is main difference between VAE and Vanilla Autoencoder?",
     "path": "posts/se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder.md",
-    "curated_at": "2026-12-11T15:05:35.815083+00:00"
+    "curated_at": "2026-12-12T14:47:44.622756+00:00"
   },
   {
     "id": "se-ai-50890-why-is-gpu-used-over-tpu",
     "title": "Why is GPU used over TPU",
     "path": "posts/se-ai-50890-why-is-gpu-used-over-tpu.md",
-    "curated_at": "2026-12-11T15:05:35.705426+00:00"
+    "curated_at": "2026-12-12T14:47:44.453036+00:00"
   },
   {
     "id": "se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss",
     "title": "What does it mean when validation loss starts rising while training loss keeps falling?",
     "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md",
-    "curated_at": "2026-12-11T15:05:35.540374+00:00"
+    "curated_at": "2026-12-12T14:47:44.287746+00:00"
   },
   {
     "id": "se-ai-50878-how-do-large-language-models-decide-which-sources-to-cite-in-ai-generate",

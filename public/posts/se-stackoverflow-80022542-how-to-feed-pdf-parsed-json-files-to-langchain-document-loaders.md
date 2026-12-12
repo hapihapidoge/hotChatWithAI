@@ -1,6 +1,6 @@
 # How to feed PDF parsed JSON files to langchain document loaders?
 
-Curated at: `2026-12-11T15:05:36.573676+00:00`
+Curated at: `2026-12-12T14:47:45.393319+00:00`
 Model: `Public Q&A`
 Author: `Surftware Technologies`
 Tags: `public-q&a, Stack Overflow, python, langchain`
@@ -10,9 +10,9 @@ Source: https://stackoverflow.com/questions/80022542/how-to-feed-pdf-parsed-json
 ## Why It Is Good
 
 - Public Q&A from Stack Overflow.
-- Question score: -3; answer score: 0.
+- Question score: -4; answer score: 0.
 - The answer was accepted by the question author.
-- Viewed 82 times on the source site.
+- Viewed 198 times on the source site.
 
 ## Question
 

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T15:05:36.748139+00:00",
+  "generated_at": "2026-12-12T14:47:45.602242+00:00",
   "summary": {
-    "items": 82,
+    "items": 83,
     "tags": [
       "AI Stack Exchange",
       "GenAI Stack Exchange",
@@ -112,6 +112,8 @@
       "tool-calling",
       "tpu",
       "training",
+      "training-datasets",
+      "transformer",
       "transformers",
       "validation-datasets",
       "variational-autoencoder",
@@ -148,13 +150,39 @@
       "source_url": "https://stackoverflow.com/questions/80022542/how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders",
       "quality_signals": [
         "Public Q&A from Stack Overflow.",
-        "Question score: -3; answer score: 0.",
+        "Question score: -4; answer score: 0.",
         "The answer was accepted by the question author.",
-        "Viewed 82 times on the source site."
+        "Viewed 198 times on the source site."
       ],
       "created_at": "2026-12-11T13:33:54+00:00",
-      "curated_at": "2026-12-11T15:05:36.573676+00:00",
+      "curated_at": "2026-12-12T14:47:45.393319+00:00",
       "path": "posts/se-stackoverflow-80022542-how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders.md"
+    },
+    {
+      "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",
+      "title": "What do the source and target training data sets for code completion models look like?",
+      "question": "What do the source and target training data sets for code completion models look like? For exmaple, Qwen2.5 Coder , according to its paper , \"was \"pretrained on a vast corpus of over 5.5 trillion tokens\" \"collected [from] public repositories from GitHub created before February 2024, spanning 92 programming languages.\" But what do the source and target datasets look like?",
+      "answer": "They use fill-in-the-middle (FIM): Bavarian, Mohammad, Heewoo Jun, Nikolas Tezak, et al. “ Efficient Training of Language Models to Fill in the Middle .” arXiv:2207.14255. Preprint, arXiv, July 28, 2022. According to p. 6 of Hui, Binyuan, Jian Yang, Zeyu Cui, et al. “ Qwen2.5-Coder Technical Report .” arXiv:2409.12186. Preprint, arXiv, November 12, 2024. 3.2.1 File-Level Pretraining File-level pretraining focuses on learning from individual code files. In this stage, the maximum training sequence length is set to 8,192 tokens, covering 5.2T of high-quality data. The training objectives include next token prediction and fill-in-the-middle (FIM) ( Bavarian et al., 2022 ). The specific FIM format is shown in Figure 3. File-Level FIM format. <|fim_prefix|>{code_pre}<|fim_suffix|>{code_suf}<|fim_middle|>{code_mid}<|endoftext|> Figure 3: File-Level FIM format. So, basically: source target <|fim_prefix|>{code_pre}<|fim_suffix|>{code_suf} <|fim_middle|>{code_mid}<|endoftext|> They also do repo-level pre-training for larger code fragments.",
+      "summary": "They use fill-in-the-middle (FIM): Bavarian, Mohammad, Heewoo Jun, Nikolas Tezak, et al. “ Efficient Training of Language Models to Fill in the Middle .” arXiv:2207.14255. Preprint, arXiv, July 28, 2022. According to p....",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "training",
+        "transformer",
+        "large-language-models",
+        "training-datasets"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "Geremia",
+      "source_url": "https://ai.stackexchange.com/questions/51896/what-do-the-source-and-target-training-data-sets-for-code-completion-models-look",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 1; answer score: 1.",
+        "Viewed 21 times on the source site."
+      ],
+      "created_at": "2026-12-10T17:00:56+00:00",
+      "curated_at": "2026-12-12T14:47:44.767896+00:00",
+      "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md"
     },
     {
       "id": "se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder",
@@ -177,10 +205,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 30 times on the source site."
+        "Viewed 35 times on the source site."
       ],
       "created_at": "2026-12-08T15:44:21+00:00",
-      "curated_at": "2026-12-11T15:05:35.815083+00:00",
+      "curated_at": "2026-12-12T14:47:44.622756+00:00",
       "path": "posts/se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder.md"
     },
     {
@@ -203,10 +231,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 63 times on the source site."
+        "Viewed 71 times on the source site."
       ],
       "created_at": "2026-12-07T23:23:03+00:00",
-      "curated_at": "2026-12-11T15:05:35.705426+00:00",
+      "curated_at": "2026-12-12T14:47:44.453036+00:00",
       "path": "posts/se-ai-50890-why-is-gpu-used-over-tpu.md"
     },
     {
@@ -230,7 +258,7 @@
         "Viewed 50 times on the source site."
       ],
       "created_at": "2026-11-30T04:03:36+00:00",
-      "curated_at": "2026-12-11T15:05:35.540374+00:00",
+      "curated_at": "2026-12-12T14:47:44.287746+00:00",
       "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md"
     },
     {
@@ -257,30 +285,6 @@
       "created_at": "2026-11-27T08:45:27+00:00",
       "curated_at": "2026-12-10T14:28:20.552134+00:00",
       "path": "posts/se-ai-50878-how-do-large-language-models-decide-which-sources-to-cite-in-ai-generate.md"
-    },
-    {
-      "id": "se-genai-2997-why-ollama-takes-a-long-time-to-generate-a-response-after-a-long-wait",
-      "title": "Why ollama takes a long time to generate a response after a long wait?",
-      "question": "I'm running Ollama on Ubuntu. When I restart my system and ask my first question, it takes a long time to receive the first response. After that, subsequent questions are answered very quickly. If I wait about 20 minutes without submitting any questions, the next response takes just as long as the initial one. Why does this happen, and is there a way to prevent it so that responses are always generated quickly?",
-      "answer": "If you are running Ollama as a systemd service on Ubuntu and the model is reloaded every time you submit the first question, you need to edit the service file: /etc/systemd/system/ollama.service Add the following line: Environment=\"OLLAMA_KEEP_ALIVE=-1\" And restart the ollama/service with: systemctl restart ollama This setting means that when you submit a question, the corresponding model is loaded into memory, or into VRAM if you are using a GPU and remains there indefinitely until you explicitly unload it. You can also enter a specific time period. Otherwise, Ollama unloads the model from memory after a certain period of inactivity. This is why subsequent requests take longer again, the model first has to be loaded back into memory. If you have an NVIDIA graphics card, you can monitor this using nvidia-smi to check whether the model remains loaded in VRAM. This way, the model stays loaded and subsequent requests can be processed without having to reload it each time. Alternatively, you can change the amount of time all models are loaded into memory by setting the OLLAMA_KEEP_ALIVE environment variable when starting the Ollama server. The OLLAMA_KEEP_ALIVE variable uses the same parameter types as the keep_alive parameter types mentioned above. Refer to the section explaining how to configure the Ollama server to correctly set the environment variable. The keep_alive API para...",
-      "summary": "If you are running Ollama as a systemd service on Ubuntu and the model is reloaded every time you submit the first question, you need to edit the service file: /etc/systemd/system/ollama.service Add the following line:...",
-      "tags": [
-        "public-q&a",
-        "GenAI Stack Exchange",
-        "llm",
-        "ollama"
-      ],
-      "model": "Public Q&A",
-      "author_alias": "ReflectYourCharacter",
-      "source_url": "https://genai.stackexchange.com/questions/2997/why-ollama-takes-a-long-time-to-generate-a-response-after-a-long-wait",
-      "quality_signals": [
-        "Public Q&A from GenAI Stack Exchange.",
-        "Question score: 2; answer score: 1.",
-        "Viewed 171 times on the source site."
-      ],
-      "created_at": "2026-11-19T17:24:37+00:00",
-      "curated_at": "2026-12-02T21:37:10.286224+00:00",
-      "path": "posts/se-genai-2997-why-ollama-takes-a-long-time-to-generate-a-response-after-a-long-wait.md"
     }
   ],
   "entries": [
@@ -301,13 +305,39 @@
       "source_url": "https://stackoverflow.com/questions/80022542/how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders",
       "quality_signals": [
         "Public Q&A from Stack Overflow.",
-        "Question score: -3; answer score: 0.",
+        "Question score: -4; answer score: 0.",
         "The answer was accepted by the question author.",
-        "Viewed 82 times on the source site."
+        "Viewed 198 times on the source site."
       ],
       "created_at": "2026-12-11T13:33:54+00:00",
-      "curated_at": "2026-12-11T15:05:36.573676+00:00",
+      "curated_at": "2026-12-12T14:47:45.393319+00:00",
       "path": "posts/se-stackoverflow-80022542-how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders.md"
+    },
+    {
+      "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",
+      "title": "What do the source and target training data sets for code completion models look like?",
+      "question": "What do the source and target training data sets for code completion models look like? For exmaple, Qwen2.5 Coder , according to its paper , \"was \"pretrained on a vast corpus of over 5.5 trillion tokens\" \"collected [from] public repositories from GitHub created before February 2024, spanning 92 programming languages.\" But what do the source and target datasets look like?",
+      "answer": "They use fill-in-the-middle (FIM): Bavarian, Mohammad, Heewoo Jun, Nikolas Tezak, et al. “ Efficient Training of Language Models to Fill in the Middle .” arXiv:2207.14255. Preprint, arXiv, July 28, 2022. According to p. 6 of Hui, Binyuan, Jian Yang, Zeyu Cui, et al. “ Qwen2.5-Coder Technical Report .” arXiv:2409.12186. Preprint, arXiv, November 12, 2024. 3.2.1 File-Level Pretraining File-level pretraining focuses on learning from individual code files. In this stage, the maximum training sequence length is set to 8,192 tokens, covering 5.2T of high-quality data. The training objectives include next token prediction and fill-in-the-middle (FIM) ( Bavarian et al., 2022 ). The specific FIM format is shown in Figure 3. File-Level FIM format. <|fim_prefix|>{code_pre}<|fim_suffix|>{code_suf}<|fim_middle|>{code_mid}<|endoftext|> Figure 3: File-Level FIM format. So, basically: source target <|fim_prefix|>{code_pre}<|fim_suffix|>{code_suf} <|fim_middle|>{code_mid}<|endoftext|> They also do repo-level pre-training for larger code fragments.",
+      "summary": "They use fill-in-the-middle (FIM): Bavarian, Mohammad, Heewoo Jun, Nikolas Tezak, et al. “ Efficient Training of Language Models to Fill in the Middle .” arXiv:2207.14255. Preprint, arXiv, July 28, 2022. According to p....",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "training",
+        "transformer",
+        "large-language-models",
+        "training-datasets"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "Geremia",
+      "source_url": "https://ai.stackexchange.com/questions/51896/what-do-the-source-and-target-training-data-sets-for-code-completion-models-look",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 1; answer score: 1.",
+        "Viewed 21 times on the source site."
+      ],
+      "created_at": "2026-12-10T17:00:56+00:00",
+      "curated_at": "2026-12-12T14:47:44.767896+00:00",
+      "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md"
     },
     {
       "id": "se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder",
@@ -330,10 +360,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 30 times on the source site."
+        "Viewed 35 times on the source site."
       ],
       "created_at": "2026-12-08T15:44:21+00:00",
-      "curated_at": "2026-12-11T15:05:35.815083+00:00",
+      "curated_at": "2026-12-12T14:47:44.622756+00:00",
       "path": "posts/se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder.md"
     },
     {
@@ -356,10 +386,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 63 times on the source site."
+        "Viewed 71 times on the source site."
       ],
       "created_at": "2026-12-07T23:23:03+00:00",
-      "curated_at": "2026-12-11T15:05:35.705426+00:00",
+      "curated_at": "2026-12-12T14:47:44.453036+00:00",
       "path": "posts/se-ai-50890-why-is-gpu-used-over-tpu.md"
     },
     {
@@ -383,7 +413,7 @@
         "Viewed 50 times on the source site."
       ],
       "created_at": "2026-11-30T04:03:36+00:00",
-      "curated_at": "2026-12-11T15:05:35.540374+00:00",
+      "curated_at": "2026-12-12T14:47:44.287746+00:00",
       "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md"
     },
     {

@@ -1,6 +1,6 @@
 # What do the source and target training data sets for code completion models look like?
 
-Curated at: `2026-12-12T14:47:44.767896+00:00`
+Curated at: `2026-12-13T13:27:37.747835+00:00`
 Model: `Public Q&A`
 Author: `Geremia`
 Tags: `public-q&a, AI Stack Exchange, training, transformer, large-language-models, training-datasets`
@@ -11,7 +11,8 @@ Source: https://ai.stackexchange.com/questions/51896/what-do-the-source-and-targ
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 1; answer score: 1.
-- Viewed 21 times on the source site.
+- The answer was accepted by the question author.
+- Viewed 26 times on the source site.
 
 ## Question
 

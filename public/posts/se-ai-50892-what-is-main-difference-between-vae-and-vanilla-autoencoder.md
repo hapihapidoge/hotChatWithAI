@@ -1,6 +1,6 @@
 # What is main difference between VAE and Vanilla Autoencoder?
 
-Curated at: `2026-12-13T13:27:37.632991+00:00`
+Curated at: `2026-12-14T14:05:01.400260+00:00`
 Model: `Public Q&A`
 Author: `nbro`
 Tags: `public-q&a, AI Stack Exchange, comparison, generative-model, autoencoders, variational-autoencoder, research`
@@ -10,8 +10,8 @@ Source: https://ai.stackexchange.com/questions/50892/what-is-main-difference-bet
 ## Why It Is Good
 
 - Public Q&A from AI Stack Exchange.
-- Question score: 1; answer score: 1.
-- Viewed 37 times on the source site.
+- Question score: 1; answer score: 2.
+- Viewed 49 times on the source site.
 
 ## Question
 

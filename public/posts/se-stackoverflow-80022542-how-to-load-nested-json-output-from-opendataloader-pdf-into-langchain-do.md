@@ -1,6 +1,6 @@
 # How to load nested JSON output from OpenDataLoader PDF into LangChain Documents?
 
-Curated at: `2026-12-14T14:05:02.252782+00:00`
+Curated at: `2026-12-15T19:31:17.070883+00:00`
 Model: `Public Q&A`
 Author: `Surftware Technologies`
 Tags: `public-q&a, Stack Overflow, tooling-recommendation, python, langchain`
@@ -12,7 +12,7 @@ Source: https://stackoverflow.com/questions/80022542/how-to-load-nested-json-out
 - Public Q&A from Stack Overflow.
 - Question score: -3; answer score: 2.
 - The answer was accepted by the question author.
-- Viewed 400 times on the source site.
+- Viewed 520 times on the source site.
 
 ## Question
 

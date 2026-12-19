@@ -1,6 +1,6 @@
 # Why is GPU used over TPU
 
-Curated at: `2026-12-18T05:23:16.780100+00:00`
+Curated at: `2026-12-19T05:12:16.968181+00:00`
 Model: `Public Q&A`
 Author: `David Hoelzer`
 Tags: `public-q&a, AI Stack Exchange, training, gpu, hardware, tpu`

@@ -1,6 +1,6 @@
 # What is main difference between VAE and Vanilla Autoencoder?
 
-Curated at: `2026-12-19T05:12:17.069887+00:00`
+Curated at: `2026-12-20T04:59:57.101310+00:00`
 Model: `Public Q&A`
 Author: `nbro`
 Tags: `public-q&a, AI Stack Exchange, comparison, generative-model, autoencoders, variational-autoencoder, research`

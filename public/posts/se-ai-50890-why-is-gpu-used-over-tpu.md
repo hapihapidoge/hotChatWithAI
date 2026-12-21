@@ -1,6 +1,6 @@
 # Why is GPU used over TPU
 
-Curated at: `2026-12-20T04:59:56.999852+00:00`
+Curated at: `2026-12-21T05:40:33.429521+00:00`
 Model: `Public Q&A`
 Author: `David Hoelzer`
 Tags: `public-q&a, AI Stack Exchange, training, gpu, hardware, tpu`
@@ -11,7 +11,7 @@ Source: https://ai.stackexchange.com/questions/50890/why-is-gpu-used-over-tpu
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 1; answer score: 1.
-- Viewed 94 times on the source site.
+- Viewed 97 times on the source site.
 
 ## Question
 

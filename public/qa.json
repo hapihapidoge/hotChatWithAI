@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-21T05:40:34.384689+00:00",
+  "generated_at": "2026-12-22T06:43:27.046064+00:00",
   "summary": {
-    "items": 84,
+    "items": 85,
     "tags": [
       "AI Stack Exchange",
       "GenAI Stack Exchange",
       "GitHub Pages",
       "Stack Overflow",
+      "activation-functions",
       "agent",
       "agentic",
       "agi",
@@ -42,6 +43,7 @@
       "fine-tuning",
       "gemini",
       "genai-ecosystem",
+      "generative-adversarial-networks",
       "generative-model",
       "github-copilot",
       "google",
@@ -154,10 +156,10 @@
         "Public Q&A from Stack Overflow.",
         "Question score: -3; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 672 times on the source site."
+        "Viewed 681 times on the source site."
       ],
       "created_at": "2026-12-11T13:33:54+00:00",
-      "curated_at": "2026-12-21T05:40:34.256570+00:00",
+      "curated_at": "2026-12-22T06:43:26.874928+00:00",
       "path": "posts/se-stackoverflow-80022542-how-to-load-nested-json-output-from-opendataloader-pdf-into-langchain-do.md"
     },
     {
@@ -181,10 +183,10 @@
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 77 times on the source site."
+        "Viewed 86 times on the source site."
       ],
       "created_at": "2026-12-10T17:00:56+00:00",
-      "curated_at": "2026-12-21T05:40:33.653731+00:00",
+      "curated_at": "2026-12-22T06:43:26.300301+00:00",
       "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md"
     },
     {
@@ -208,11 +210,35 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 2.",
-        "Viewed 70 times on the source site."
+        "Viewed 76 times on the source site."
       ],
       "created_at": "2026-12-08T15:44:21+00:00",
-      "curated_at": "2026-12-21T05:40:33.531919+00:00",
+      "curated_at": "2026-12-22T06:43:26.196938+00:00",
       "path": "posts/se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder.md"
+    },
+    {
+      "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
+      "title": "Sigmoid vs Tanh in GANs",
+      "question": "I am working with generative adversarial networks and as a training set I have chosen the MNIST dataset. Consider the following architecture written in julia/Flux [code omitted] On the last layer of the generator I have tried out two different functions for F : sigmoid and tanh. I have scaled the dataset accordingly to respectively ranges [0,1] and [-1,1]. My idea behind this scaling was to prevent the discriminator from finding a trivial tell of what is real data and what is fake by looking at the ranges. I have trained a network for both approaches with exactly the same parameters over 15 epochs. Here are the results: While the tanh version seems to give reasonable results, the sigmoid ve...",
+      "answer": "It's important to remember that Gans are often unstable in training. It's very likely this difference is explained not by the activation but just the randomness in runs. Try 4 run each of both activations, and average out the results. It's possible that after doing this, the difference will disappear. However, if a difference still persists, it's likely caused by the narrower range of sigmoid. Even if you scaled the data, the learning rate will still be the same for both. Sigmoid has a smaller range where the activation isn't saturated, and with a large enough learning rate this can be less stable.",
+      "summary": "It's important to remember that Gans are often unstable in training. It's very likely this difference is explained not by the activation but just the randomness in runs. Try 4 run each of both activations, and average o...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "generative-adversarial-networks",
+        "activation-functions"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "chessprogrammer",
+      "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 3; answer score: 1.",
+        "Viewed 87 times on the source site."
+      ],
+      "created_at": "2026-12-19T23:58:27+00:00",
+      "curated_at": "2026-12-22T06:43:26.093781+00:00",
+      "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {
       "id": "se-ai-50890-why-is-gpu-used-over-tpu",
@@ -263,31 +289,6 @@
       "created_at": "2026-11-30T04:03:36+00:00",
       "curated_at": "2026-12-13T13:27:37.383443+00:00",
       "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md"
-    },
-    {
-      "id": "se-stackoverflow-80022542-how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders",
-      "title": "How to feed PDF parsed JSON files to langchain document loaders?",
-      "question": "I am using a PDF parsing library to parse and convert PDFs (mostly research papers) into JSON files. I am struggling to figure out what type of a data loader / document loaders / class of loaders will be right to load up these JSON files into a document list while I am trying to build a LangChain based RAG application, in a way that I can give these JSON files from the PDF into the chunking functions after loading them.",
-      "answer": "You don't need a special JSON loader for this. You can use LangChain's Document class to convert each parsed JSON file into a document, keeping the paper's content in page_content and useful details like title, author, and page number in metadata. Then pass the documents to a text splitter for chunking before generating embeddings for your RAG pipeline.",
-      "summary": "You don't need a special JSON loader for this. You can use LangChain's Document class to convert each parsed JSON file into a document, keeping the paper's content in page_content and useful details like title, author,...",
-      "tags": [
-        "public-q&a",
-        "Stack Overflow",
-        "python",
-        "langchain"
-      ],
-      "model": "Public Q&A",
-      "author_alias": "Surftware Technologies",
-      "source_url": "https://stackoverflow.com/questions/80022542/how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders",
-      "quality_signals": [
-        "Public Q&A from Stack Overflow.",
-        "Question score: -4; answer score: 0.",
-        "The answer was accepted by the question author.",
-        "Viewed 198 times on the source site."
-      ],
-      "created_at": "2026-12-11T13:33:54+00:00",
-      "curated_at": "2026-12-12T14:47:45.393319+00:00",
-      "path": "posts/se-stackoverflow-80022542-how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders.md"
     }
   ],
   "entries": [
@@ -311,10 +312,10 @@
         "Public Q&A from Stack Overflow.",
         "Question score: -3; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 672 times on the source site."
+        "Viewed 681 times on the source site."
       ],
       "created_at": "2026-12-11T13:33:54+00:00",
-      "curated_at": "2026-12-21T05:40:34.256570+00:00",
+      "curated_at": "2026-12-22T06:43:26.874928+00:00",
       "path": "posts/se-stackoverflow-80022542-how-to-load-nested-json-output-from-opendataloader-pdf-into-langchain-do.md"
     },
     {
@@ -338,10 +339,10 @@
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 77 times on the source site."
+        "Viewed 86 times on the source site."
       ],
       "created_at": "2026-12-10T17:00:56+00:00",
-      "curated_at": "2026-12-21T05:40:33.653731+00:00",
+      "curated_at": "2026-12-22T06:43:26.300301+00:00",
       "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md"
     },
     {
@@ -365,11 +366,35 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 2.",
-        "Viewed 70 times on the source site."
+        "Viewed 76 times on the source site."
       ],
       "created_at": "2026-12-08T15:44:21+00:00",
-      "curated_at": "2026-12-21T05:40:33.531919+00:00",
+      "curated_at": "2026-12-22T06:43:26.196938+00:00",
       "path": "posts/se-ai-50892-what-is-main-difference-between-vae-and-vanilla-autoencoder.md"
+    },
+    {
+      "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
+      "title": "Sigmoid vs Tanh in GANs",
+      "question": "I am working with generative adversarial networks and as a training set I have chosen the MNIST dataset. Consider the following architecture written in julia/Flux [code omitted] On the last layer of the generator I have tried out two different functions for F : sigmoid and tanh. I have scaled the dataset accordingly to respectively ranges [0,1] and [-1,1]. My idea behind this scaling was to prevent the discriminator from finding a trivial tell of what is real data and what is fake by looking at the ranges. I have trained a network for both approaches with exactly the same parameters over 15 epochs. Here are the results: While the tanh version seems to give reasonable results, the sigmoid ve...",
+      "answer": "It's important to remember that Gans are often unstable in training. It's very likely this difference is explained not by the activation but just the randomness in runs. Try 4 run each of both activations, and average out the results. It's possible that after doing this, the difference will disappear. However, if a difference still persists, it's likely caused by the narrower range of sigmoid. Even if you scaled the data, the learning rate will still be the same for both. Sigmoid has a smaller range where the activation isn't saturated, and with a large enough learning rate this can be less stable.",
+      "summary": "It's important to remember that Gans are often unstable in training. It's very likely this difference is explained not by the activation but just the randomness in runs. Try 4 run each of both activations, and average o...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "generative-adversarial-networks",
+        "activation-functions"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "chessprogrammer",
+      "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 3; answer score: 1.",
+        "Viewed 87 times on the source site."
+      ],
+      "created_at": "2026-12-19T23:58:27+00:00",
+      "curated_at": "2026-12-22T06:43:26.093781+00:00",
+      "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {
       "id": "se-ai-50890-why-is-gpu-used-over-tpu",

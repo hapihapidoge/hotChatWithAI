@@ -1,8 +1,8 @@
 # Sigmoid vs Tanh in GANs
 
-Curated at: `2026-12-22T06:43:26.093781+00:00`
+Curated at: `2026-12-23T06:00:24.270438+00:00`
 Model: `Public Q&A`
-Author: `chessprogrammer`
+Author: `adsp42`
 Tags: `public-q&a, AI Stack Exchange, generative-adversarial-networks, activation-functions`
 Source: https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans
 
@@ -11,7 +11,8 @@ Source: https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 3; answer score: 1.
-- Viewed 87 times on the source site.
+- The answer was accepted by the question author.
+- Viewed 233 times on the source site.
 
 ## Question
 
@@ -19,4 +20,4 @@ I am working with generative adversarial networks and as a training set I have c
 
 ## Answer
 
-It's important to remember that Gans are often unstable in training. It's very likely this difference is explained not by the activation but just the randomness in runs. Try 4 run each of both activations, and average out the results. It's possible that after doing this, the difference will disappear. However, if a difference still persists, it's likely caused by the narrower range of sigmoid. Even if you scaled the data, the learning rate will still be the same for both. Sigmoid has a smaller range where the activation isn't saturated, and with a large enough learning rate this can be less stable.
+You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input to a neural network (ANN) layer ensures stability during training. Back propagation training usually starts with (small) random weights and that's positive and negative. During training the gradient for a weight depends on the incoming activation from the previous layer (in feed-forward direction). It is important that this process starts with small steps in the right direction before the weights grow to values that if are wrong will be harder to adjust (leading to learning paralysis ). With sigmoid small input values (to this learning function) would map to output (activations) around 0.5 With tanh these initial activations will map around 0 (small positive or negative values). This has two beneficial effects, small steps and possibility of sign change (in case the initial random weight is not of the desired sign).

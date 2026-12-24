@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T06:00:25.089807+00:00",
+  "generated_at": "2026-12-24T06:04:11.991365+00:00",
   "summary": {
-    "items": 85,
+    "items": 86,
     "tags": [
       "AI Stack Exchange",
       "GenAI Stack Exchange",
@@ -50,6 +50,7 @@
       "gpu",
       "gradient",
       "gradient-boosting",
+      "graph-neural-networks",
       "graphic-card",
       "hallucination",
       "hardware",
@@ -59,6 +60,7 @@
       "json",
       "k-fold-cv",
       "k-nearest-neighbors",
+      "knowledge-representation",
       "langchain",
       "large-language-model",
       "large-language-models",
@@ -82,6 +84,7 @@
       "personalization",
       "playwright",
       "privacy",
+      "program-synthesis",
       "prompt",
       "prompt-design",
       "prompting",
@@ -137,6 +140,33 @@
   },
   "featured": [
     {
+      "id": "se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-",
+      "title": "How can a GNN learn a shared semantic representation of programs across different abstraction levels?",
+      "question": "I am exploring a neuro-symbolic architecture for program synthesis and would like to understand how best to represent program semantics across different levels of abstraction. For more information on my approach, cf. https://www.youtube.com/watch?v=Asu6DOmkpQs and https://julien-livet.github.io/aicpp/assets/paper/nesy2027-livet.pdf The initial experimental domain is ARC (Abstraction and Reasoning Corpus), but the longer-term objective is to develop an architecture that could also apply to more general programming tasks. 1. The problem I am starting from an existing functional DSL for ARC, namely Michael Hodel's DSL. Its primitives include operations such as: objects(grid) colorfilter(object...",
+      "answer": "A sound design is: one shared heterogeneous-GNN trunk, small level-specific input adapters, and a training set built from semantics-preserving transformations plus hard semantic mutants. Pure contrastive learning on \"same program, two levels\" pairs is not enough — it will happily learn syntactic or dataset shortcuts. 1. Shared encoder, but not identical inputs Use separate embedding tables/adapters for DSL-H primitives and DSL-L constructs, feeding a shared message-passing trunk with typed relations. Fully separate encoders can drift into two spaces that only align on the training pairs; a fully shared encoder forces e.g. objects and a Python loop header into the same vocabulary before the model knows they are related. Adapters + shared trunk is the usual compromise (as in multi-relational GGNN / R-GCN style program encoders). Add a learned \"abstraction level\" embedding so the model can represent level when it matters (e.g. for decoding back), while your alignment loss pressures the semantic subspace to ignore it. Splitting the representation into a semantic part and a level/syntax part, and only aligning the semantic part, works better than demanding total invariance. 2. Graph representation: typed, multi-relational, execution-aware Build one heterogeneous graph per program with distinct edge types for: AST / containment (parent–child), data flow (def–use, last-write, returns...",
+      "summary": "A sound design is: one shared heterogeneous-GNN trunk, small level-specific input adapters, and a training set built from semantics-preserving transformations plus hard semantic mutants. Pure contrastive learning on \"sa...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "neural-networks",
+        "machine-learning",
+        "graph-neural-networks",
+        "knowledge-representation",
+        "program-synthesis"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "izracunpostotka",
+      "source_url": "https://ai.stackexchange.com/questions/51902/how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-differen",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 1; answer score: 1.",
+        "Viewed 47 times on the source site."
+      ],
+      "created_at": "2026-12-14T17:40:20+00:00",
+      "curated_at": "2026-12-24T06:04:11.289142+00:00",
+      "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md"
+    },
+    {
       "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",
       "title": "What do the source and target training data sets for code completion models look like?",
       "question": "What do the source and target training data sets for code completion models look like? For exmaple, Qwen2.5 Coder , according to its paper , \"was \"pretrained on a vast corpus of over 5.5 trillion tokens\" \"collected [from] public repositories from GitHub created before February 2024, spanning 92 programming languages.\" But what do the source and target datasets look like?",
@@ -157,10 +187,10 @@
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 93 times on the source site."
+        "Viewed 101 times on the source site."
       ],
       "created_at": "2026-12-10T17:00:56+00:00",
-      "curated_at": "2026-12-23T06:00:24.393508+00:00",
+      "curated_at": "2026-12-24T06:04:11.183725+00:00",
       "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md"
     },
     {
@@ -180,12 +210,12 @@
       "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
-        "Question score: 3; answer score: 1.",
+        "Question score: 5; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 233 times on the source site."
+        "Viewed 344 times on the source site."
       ],
       "created_at": "2026-12-19T23:58:27+00:00",
-      "curated_at": "2026-12-23T06:00:24.270438+00:00",
+      "curated_at": "2026-12-24T06:04:11.078029+00:00",
       "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {
@@ -266,33 +296,36 @@
       "created_at": "2026-12-07T23:23:03+00:00",
       "curated_at": "2026-12-21T05:40:33.429521+00:00",
       "path": "posts/se-ai-50890-why-is-gpu-used-over-tpu.md"
-    },
+    }
+  ],
+  "entries": [
     {
-      "id": "se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss",
-      "title": "What does it mean when validation loss starts rising while training loss keeps falling?",
-      "question": "I am a beginner training a small neural network, and I am watching the training loss and the validation loss as it learns. At first both losses go down together, but after a while the training loss keeps falling while the validation loss starts to rise again. I have read that this is a sign of overfitting, but I am not sure I really understand what is happening inside the model. Why would the model keep getting better on the training data while getting worse on new data? What should I do when I see this pattern — stop training, change something about the model, or get more data?",
-      "answer": "This is indeed overfitting. Think of it this way: You are trying to model some underlying problem. The training data is supposed to be representative of that problem. A model is only good if it generalizes and understands the underlying patterns. At an extreme, imagine a model that simply memorizes the answers on the training dataset. It will get perfect accuray on train data, but zero accuracy on validation. At the other extreme, imagine a model that correctly identfies the underlying pattern. It will do equally well on train and validation data. Overfitting simply means your model has transitioned from correctly modeling the underlying problem, to modeling the train data at the expense of generalization. To fix this you can: Find more data Regularize your model, using L1, L2, dropout, etc Try ensembles like bagging and boosting Simply stop training",
-      "summary": "This is indeed overfitting. Think of it this way: You are trying to model some underlying problem. The training data is supposed to be representative of that problem. A model is only good if it generalizes and understan...",
+      "id": "se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-",
+      "title": "How can a GNN learn a shared semantic representation of programs across different abstraction levels?",
+      "question": "I am exploring a neuro-symbolic architecture for program synthesis and would like to understand how best to represent program semantics across different levels of abstraction. For more information on my approach, cf. https://www.youtube.com/watch?v=Asu6DOmkpQs and https://julien-livet.github.io/aicpp/assets/paper/nesy2027-livet.pdf The initial experimental domain is ARC (Abstraction and Reasoning Corpus), but the longer-term objective is to develop an architecture that could also apply to more general programming tasks. 1. The problem I am starting from an existing functional DSL for ARC, namely Michael Hodel's DSL. Its primitives include operations such as: objects(grid) colorfilter(object...",
+      "answer": "A sound design is: one shared heterogeneous-GNN trunk, small level-specific input adapters, and a training set built from semantics-preserving transformations plus hard semantic mutants. Pure contrastive learning on \"same program, two levels\" pairs is not enough — it will happily learn syntactic or dataset shortcuts. 1. Shared encoder, but not identical inputs Use separate embedding tables/adapters for DSL-H primitives and DSL-L constructs, feeding a shared message-passing trunk with typed relations. Fully separate encoders can drift into two spaces that only align on the training pairs; a fully shared encoder forces e.g. objects and a Python loop header into the same vocabulary before the model knows they are related. Adapters + shared trunk is the usual compromise (as in multi-relational GGNN / R-GCN style program encoders). Add a learned \"abstraction level\" embedding so the model can represent level when it matters (e.g. for decoding back), while your alignment loss pressures the semantic subspace to ignore it. Splitting the representation into a semantic part and a level/syntax part, and only aligning the semantic part, works better than demanding total invariance. 2. Graph representation: typed, multi-relational, execution-aware Build one heterogeneous graph per program with distinct edge types for: AST / containment (parent–child), data flow (def–use, last-write, returns...",
+      "summary": "A sound design is: one shared heterogeneous-GNN trunk, small level-specific input adapters, and a training set built from semantics-preserving transformations plus hard semantic mutants. Pure contrastive learning on \"sa...",
       "tags": [
         "public-q&a",
         "AI Stack Exchange",
         "neural-networks",
-        "overfitting"
+        "machine-learning",
+        "graph-neural-networks",
+        "knowledge-representation",
+        "program-synthesis"
       ],
       "model": "Public Q&A",
-      "author_alias": "chessprogrammer",
-      "source_url": "https://ai.stackexchange.com/questions/50879/what-does-it-mean-when-validation-loss-starts-rising-while-training-loss-keeps-f",
+      "author_alias": "izracunpostotka",
+      "source_url": "https://ai.stackexchange.com/questions/51902/how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-differen",
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 51 times on the source site."
+        "Viewed 47 times on the source site."
       ],
-      "created_at": "2026-11-30T04:03:36+00:00",
-      "curated_at": "2026-12-13T13:27:37.383443+00:00",
-      "path": "posts/se-ai-50879-what-does-it-mean-when-validation-loss-starts-rising-while-training-loss.md"
-    }
-  ],
-  "entries": [
+      "created_at": "2026-12-14T17:40:20+00:00",
+      "curated_at": "2026-12-24T06:04:11.289142+00:00",
+      "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md"
+    },
     {
       "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",
       "title": "What do the source and target training data sets for code completion models look like?",
@@ -314,10 +347,10 @@
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 93 times on the source site."
+        "Viewed 101 times on the source site."
       ],
       "created_at": "2026-12-10T17:00:56+00:00",
-      "curated_at": "2026-12-23T06:00:24.393508+00:00",
+      "curated_at": "2026-12-24T06:04:11.183725+00:00",
       "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md"
     },
     {
@@ -337,12 +370,12 @@
       "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
-        "Question score: 3; answer score: 1.",
+        "Question score: 5; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 233 times on the source site."
+        "Viewed 344 times on the source site."
       ],
       "created_at": "2026-12-19T23:58:27+00:00",
-      "curated_at": "2026-12-23T06:00:24.270438+00:00",
+      "curated_at": "2026-12-24T06:04:11.078029+00:00",
       "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {

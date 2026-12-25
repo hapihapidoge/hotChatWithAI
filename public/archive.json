@@ -3,19 +3,19 @@
     "id": "se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-",
     "title": "How can a GNN learn a shared semantic representation of programs across different abstraction levels?",
     "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md",
-    "curated_at": "2026-12-24T06:04:11.289142+00:00"
+    "curated_at": "2026-12-25T05:59:29.965315+00:00"
+  },
+  {
+    "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
+    "title": "Sigmoid vs Tanh in GANs",
+    "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md",
+    "curated_at": "2026-12-25T05:59:29.862431+00:00"
   },
   {
     "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",
     "title": "What do the source and target training data sets for code completion models look like?",
     "path": "posts/se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod.md",
     "curated_at": "2026-12-24T06:04:11.183725+00:00"
-  },
-  {
-    "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
-    "title": "Sigmoid vs Tanh in GANs",
-    "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md",
-    "curated_at": "2026-12-24T06:04:11.078029+00:00"
   },
   {
     "id": "se-stackoverflow-80022542-how-to-load-nested-json-output-from-opendataloader-pdf-into-langchain-do",

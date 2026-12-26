@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:59:30.719069+00:00",
+  "generated_at": "2026-12-26T05:53:12.453013+00:00",
   "summary": {
     "items": 86,
     "tags": [
@@ -160,10 +160,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 50 times on the source site."
+        "Viewed 52 times on the source site."
       ],
       "created_at": "2026-12-14T17:40:20+00:00",
-      "curated_at": "2026-12-25T05:59:29.965315+00:00",
+      "curated_at": "2026-12-26T05:53:11.802878+00:00",
       "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md"
     },
     {
@@ -185,10 +185,10 @@
         "Public Q&A from AI Stack Exchange.",
         "Question score: 6; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 395 times on the source site."
+        "Viewed 398 times on the source site."
       ],
       "created_at": "2026-12-19T23:58:27+00:00",
-      "curated_at": "2026-12-25T05:59:29.862431+00:00",
+      "curated_at": "2026-12-26T05:53:11.727527+00:00",
       "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {
@@ -320,10 +320,10 @@
       "quality_signals": [
         "Public Q&A from AI Stack Exchange.",
         "Question score: 1; answer score: 1.",
-        "Viewed 50 times on the source site."
+        "Viewed 52 times on the source site."
       ],
       "created_at": "2026-12-14T17:40:20+00:00",
-      "curated_at": "2026-12-25T05:59:29.965315+00:00",
+      "curated_at": "2026-12-26T05:53:11.802878+00:00",
       "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md"
     },
     {
@@ -345,10 +345,10 @@
         "Public Q&A from AI Stack Exchange.",
         "Question score: 6; answer score: 2.",
         "The answer was accepted by the question author.",
-        "Viewed 395 times on the source site."
+        "Viewed 398 times on the source site."
       ],
       "created_at": "2026-12-19T23:58:27+00:00",
-      "curated_at": "2026-12-25T05:59:29.862431+00:00",
+      "curated_at": "2026-12-26T05:53:11.727527+00:00",
       "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {

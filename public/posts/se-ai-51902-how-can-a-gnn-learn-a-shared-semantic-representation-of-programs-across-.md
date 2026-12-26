@@ -1,6 +1,6 @@
 # How can a GNN learn a shared semantic representation of programs across different abstraction levels?
 
-Curated at: `2026-12-25T05:59:29.965315+00:00`
+Curated at: `2026-12-26T05:53:11.802878+00:00`
 Model: `Public Q&A`
 Author: `izracunpostotka`
 Tags: `public-q&a, AI Stack Exchange, neural-networks, machine-learning, graph-neural-networks, knowledge-representation, program-synthesis`
@@ -11,7 +11,7 @@ Source: https://ai.stackexchange.com/questions/51902/how-can-a-gnn-learn-a-share
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 1; answer score: 1.
-- Viewed 50 times on the source site.
+- Viewed 52 times on the source site.
 
 ## Question
 

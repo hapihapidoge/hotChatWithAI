@@ -3,13 +3,19 @@
     "id": "se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-",
     "title": "How can a GNN learn a shared semantic representation of programs across different abstraction levels?",
     "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md",
-    "curated_at": "2026-12-27T05:45:06.683257+00:00"
+    "curated_at": "2026-12-28T06:33:11.260179+00:00"
+  },
+  {
+    "id": "se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo",
+    "title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
+    "path": "posts/se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo.md",
+    "curated_at": "2026-12-28T06:33:11.155931+00:00"
   },
   {
     "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
     "title": "Sigmoid vs Tanh in GANs",
     "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md",
-    "curated_at": "2026-12-27T05:45:06.531539+00:00"
+    "curated_at": "2026-12-28T06:33:11.050000+00:00"
   },
   {
     "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",

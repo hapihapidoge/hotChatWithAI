@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:33:12.047541+00:00",
+  "generated_at": "2026-12-29T07:06:58.306562+00:00",
   "summary": {
     "items": 87,
     "tags": [
@@ -141,6 +141,55 @@
   },
   "featured": [
     {
+      "id": "se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo",
+      "title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
+      "question": "I want to understand how much can be learned about a language model from the outside, using only normal, documented API access. Many chat-completion APIs return a token count in the response (for example a usage field with prompt_tokens ). Since different model families use different tokenizers, the same string can produce different token counts. My idea is to use that as a fingerprint. The approach I am considering Pick probe strings that tokenize very differently across tokenizers, such as rare Unicode characters, emoji sequences, long digit strings, Devanagari mixed with English, and repeated whitespace. Send each probe to the API and record the reported prompt token count. Measure the f...",
+      "answer": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token message and subtracting it does give you a clean constant. The catch is that byte-pair and unigram tokenizers merge across token boundaries, so if your probe touches the template's trailing characters (or there's no special token separating them), the merge can shift the count by a token and throw off the match. To dodge that, put your probe in the middle of the message with a plain ASCII space on each side, or better yet, send two messages that differ only by the probe and subtract them. Using differences also cancels any hidden system prompt, since it shows up in both counts. With a handful of well-chosen probes (long digit runs, since families split digits into 1-digit or 3-digit chunks very differently, plus rare scripts and emoji sequences), you'll usually get a unique count vector per tokenizer family. Just don't expect more than that: the count can't distinguish a fine-tune from its base, and some providers quietly use the same open tokenizer, so a tie usually means \"same family,\" not \"busted.\"",
+      "summary": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token m...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "large-language-models",
+        "tokenization"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "dddk k",
+      "source_url": "https://ai.stackexchange.com/questions/51919/can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-model-fam",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 3; answer score: 5.",
+        "Viewed 279 times on the source site."
+      ],
+      "created_at": "2026-12-26T04:49:36+00:00",
+      "curated_at": "2026-12-29T07:06:57.310147+00:00",
+      "path": "posts/se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo.md"
+    },
+    {
+      "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
+      "title": "Sigmoid vs Tanh in GANs",
+      "question": "I am working with generative adversarial networks and as a training set I have chosen the MNIST dataset. Consider the following architecture written in julia/Flux [code omitted] On the last layer of the generator I have tried out two different functions for F : sigmoid and tanh. I have scaled the dataset accordingly to respectively ranges [0,1] and [-1,1]. My idea behind this scaling was to prevent the discriminator from finding a trivial tell of what is real data and what is fake by looking at the ranges. I have trained a network for both approaches with exactly the same parameters over 15 epochs. Here are the results: While the tanh version seems to give reasonable results, the sigmoid ve...",
+      "answer": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input to a neural network (ANN) layer ensures stability during training. Back propagation training usually starts with (small) random weights and that's positive and negative. During training the gradient for a weight depends on the incoming activation from the previous layer (in feed-forward direction). It is important that this process starts with small steps in the right direction before the weights grow to values that if are wrong will be harder to adjust (leading to learning paralysis ). With sigmoid small input values (to this learning function) would map to output (activations) around 0.5 With tanh these initial activations will map around 0 (small positive or negative values). This has two beneficial effects, small steps and possibility of sign change (in case the initial random weight is not of the desired sign).",
+      "summary": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "generative-adversarial-networks",
+        "activation-functions"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "adsp42",
+      "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 6; answer score: 2.",
+        "The answer was accepted by the question author.",
+        "Viewed 416 times on the source site."
+      ],
+      "created_at": "2026-12-19T23:58:27+00:00",
+      "curated_at": "2026-12-29T07:06:57.051672+00:00",
+      "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
+    },
+    {
       "id": "se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-",
       "title": "How can a GNN learn a shared semantic representation of programs across different abstraction levels?",
       "question": "I am exploring a neuro-symbolic architecture for program synthesis and would like to understand how best to represent program semantics across different levels of abstraction. For more information on my approach, cf. https://www.youtube.com/watch?v=Asu6DOmkpQs and https://julien-livet.github.io/aicpp/assets/paper/nesy2027-livet.pdf The initial experimental domain is ARC (Abstraction and Reasoning Corpus), but the longer-term objective is to develop an architecture that could also apply to more general programming tasks. 1. The problem I am starting from an existing functional DSL for ARC, namely Michael Hodel's DSL. Its primitives include operations such as: objects(grid) colorfilter(object...",
@@ -166,55 +215,6 @@
       "created_at": "2026-12-14T17:40:20+00:00",
       "curated_at": "2026-12-28T06:33:11.260179+00:00",
       "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md"
-    },
-    {
-      "id": "se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo",
-      "title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
-      "question": "I want to understand how much can be learned about a language model from the outside, using only normal, documented API access. Many chat-completion APIs return a token count in the response (for example a usage field with prompt_tokens ). Since different model families use different tokenizers, the same string can produce different token counts. My idea is to use that as a fingerprint. The approach I am considering Pick probe strings that tokenize very differently across tokenizers, such as rare Unicode characters, emoji sequences, long digit strings, Devanagari mixed with English, and repeated whitespace. Send each probe to the API and record the reported prompt token count. Measure the f...",
-      "answer": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token message and subtracting it does give you a clean constant. The catch is that byte-pair and unigram tokenizers merge across token boundaries, so if your probe touches the template's trailing characters (or there's no special token separating them), the merge can shift the count by a token and throw off the match. To dodge that, put your probe in the middle of the message with a plain ASCII space on each side, or better yet, send two messages that differ only by the probe and subtract them. Using differences also cancels any hidden system prompt, since it shows up in both counts. With a handful of well-chosen probes (long digit runs, since families split digits into 1-digit or 3-digit chunks very differently, plus rare scripts and emoji sequences), you'll usually get a unique count vector per tokenizer family. Just don't expect more than that: the count can't distinguish a fine-tune from its base, and some providers quietly use the same open tokenizer, so a tie usually means \"same family,\" not \"busted.\"",
-      "summary": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token m...",
-      "tags": [
-        "public-q&a",
-        "AI Stack Exchange",
-        "large-language-models",
-        "tokenization"
-      ],
-      "model": "Public Q&A",
-      "author_alias": "dddk k",
-      "source_url": "https://ai.stackexchange.com/questions/51919/can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-model-fam",
-      "quality_signals": [
-        "Public Q&A from AI Stack Exchange.",
-        "Question score: 2; answer score: 3.",
-        "Viewed 135 times on the source site."
-      ],
-      "created_at": "2026-12-26T04:49:36+00:00",
-      "curated_at": "2026-12-28T06:33:11.155931+00:00",
-      "path": "posts/se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo.md"
-    },
-    {
-      "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
-      "title": "Sigmoid vs Tanh in GANs",
-      "question": "I am working with generative adversarial networks and as a training set I have chosen the MNIST dataset. Consider the following architecture written in julia/Flux [code omitted] On the last layer of the generator I have tried out two different functions for F : sigmoid and tanh. I have scaled the dataset accordingly to respectively ranges [0,1] and [-1,1]. My idea behind this scaling was to prevent the discriminator from finding a trivial tell of what is real data and what is fake by looking at the ranges. I have trained a network for both approaches with exactly the same parameters over 15 epochs. Here are the results: While the tanh version seems to give reasonable results, the sigmoid ve...",
-      "answer": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input to a neural network (ANN) layer ensures stability during training. Back propagation training usually starts with (small) random weights and that's positive and negative. During training the gradient for a weight depends on the incoming activation from the previous layer (in feed-forward direction). It is important that this process starts with small steps in the right direction before the weights grow to values that if are wrong will be harder to adjust (leading to learning paralysis ). With sigmoid small input values (to this learning function) would map to output (activations) around 0.5 With tanh these initial activations will map around 0 (small positive or negative values). This has two beneficial effects, small steps and possibility of sign change (in case the initial random weight is not of the desired sign).",
-      "summary": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input...",
-      "tags": [
-        "public-q&a",
-        "AI Stack Exchange",
-        "generative-adversarial-networks",
-        "activation-functions"
-      ],
-      "model": "Public Q&A",
-      "author_alias": "adsp42",
-      "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
-      "quality_signals": [
-        "Public Q&A from AI Stack Exchange.",
-        "Question score: 6; answer score: 2.",
-        "The answer was accepted by the question author.",
-        "Viewed 409 times on the source site."
-      ],
-      "created_at": "2026-12-19T23:58:27+00:00",
-      "curated_at": "2026-12-28T06:33:11.050000+00:00",
-      "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {
       "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",
@@ -299,6 +299,55 @@
   ],
   "entries": [
     {
+      "id": "se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo",
+      "title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
+      "question": "I want to understand how much can be learned about a language model from the outside, using only normal, documented API access. Many chat-completion APIs return a token count in the response (for example a usage field with prompt_tokens ). Since different model families use different tokenizers, the same string can produce different token counts. My idea is to use that as a fingerprint. The approach I am considering Pick probe strings that tokenize very differently across tokenizers, such as rare Unicode characters, emoji sequences, long digit strings, Devanagari mixed with English, and repeated whitespace. Send each probe to the API and record the reported prompt token count. Measure the f...",
+      "answer": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token message and subtracting it does give you a clean constant. The catch is that byte-pair and unigram tokenizers merge across token boundaries, so if your probe touches the template's trailing characters (or there's no special token separating them), the merge can shift the count by a token and throw off the match. To dodge that, put your probe in the middle of the message with a plain ASCII space on each side, or better yet, send two messages that differ only by the probe and subtract them. Using differences also cancels any hidden system prompt, since it shows up in both counts. With a handful of well-chosen probes (long digit runs, since families split digits into 1-digit or 3-digit chunks very differently, plus rare scripts and emoji sequences), you'll usually get a unique count vector per tokenizer family. Just don't expect more than that: the count can't distinguish a fine-tune from its base, and some providers quietly use the same open tokenizer, so a tie usually means \"same family,\" not \"busted.\"",
+      "summary": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token m...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "large-language-models",
+        "tokenization"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "dddk k",
+      "source_url": "https://ai.stackexchange.com/questions/51919/can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-model-fam",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 3; answer score: 5.",
+        "Viewed 279 times on the source site."
+      ],
+      "created_at": "2026-12-26T04:49:36+00:00",
+      "curated_at": "2026-12-29T07:06:57.310147+00:00",
+      "path": "posts/se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo.md"
+    },
+    {
+      "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
+      "title": "Sigmoid vs Tanh in GANs",
+      "question": "I am working with generative adversarial networks and as a training set I have chosen the MNIST dataset. Consider the following architecture written in julia/Flux [code omitted] On the last layer of the generator I have tried out two different functions for F : sigmoid and tanh. I have scaled the dataset accordingly to respectively ranges [0,1] and [-1,1]. My idea behind this scaling was to prevent the discriminator from finding a trivial tell of what is real data and what is fake by looking at the ranges. I have trained a network for both approaches with exactly the same parameters over 15 epochs. Here are the results: While the tanh version seems to give reasonable results, the sigmoid ve...",
+      "answer": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input to a neural network (ANN) layer ensures stability during training. Back propagation training usually starts with (small) random weights and that's positive and negative. During training the gradient for a weight depends on the incoming activation from the previous layer (in feed-forward direction). It is important that this process starts with small steps in the right direction before the weights grow to values that if are wrong will be harder to adjust (leading to learning paralysis ). With sigmoid small input values (to this learning function) would map to output (activations) around 0.5 With tanh these initial activations will map around 0 (small positive or negative values). This has two beneficial effects, small steps and possibility of sign change (in case the initial random weight is not of the desired sign).",
+      "summary": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input...",
+      "tags": [
+        "public-q&a",
+        "AI Stack Exchange",
+        "generative-adversarial-networks",
+        "activation-functions"
+      ],
+      "model": "Public Q&A",
+      "author_alias": "adsp42",
+      "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
+      "quality_signals": [
+        "Public Q&A from AI Stack Exchange.",
+        "Question score: 6; answer score: 2.",
+        "The answer was accepted by the question author.",
+        "Viewed 416 times on the source site."
+      ],
+      "created_at": "2026-12-19T23:58:27+00:00",
+      "curated_at": "2026-12-29T07:06:57.051672+00:00",
+      "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
+    },
+    {
       "id": "se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-",
       "title": "How can a GNN learn a shared semantic representation of programs across different abstraction levels?",
       "question": "I am exploring a neuro-symbolic architecture for program synthesis and would like to understand how best to represent program semantics across different levels of abstraction. For more information on my approach, cf. https://www.youtube.com/watch?v=Asu6DOmkpQs and https://julien-livet.github.io/aicpp/assets/paper/nesy2027-livet.pdf The initial experimental domain is ARC (Abstraction and Reasoning Corpus), but the longer-term objective is to develop an architecture that could also apply to more general programming tasks. 1. The problem I am starting from an existing functional DSL for ARC, namely Michael Hodel's DSL. Its primitives include operations such as: objects(grid) colorfilter(object...",
@@ -324,55 +373,6 @@
       "created_at": "2026-12-14T17:40:20+00:00",
       "curated_at": "2026-12-28T06:33:11.260179+00:00",
       "path": "posts/se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-.md"
-    },
-    {
-      "id": "se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo",
-      "title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
-      "question": "I want to understand how much can be learned about a language model from the outside, using only normal, documented API access. Many chat-completion APIs return a token count in the response (for example a usage field with prompt_tokens ). Since different model families use different tokenizers, the same string can produce different token counts. My idea is to use that as a fingerprint. The approach I am considering Pick probe strings that tokenize very differently across tokenizers, such as rare Unicode characters, emoji sequences, long digit strings, Devanagari mixed with English, and repeated whitespace. Send each probe to the API and record the reported prompt token count. Measure the f...",
-      "answer": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token message and subtracting it does give you a clean constant. The catch is that byte-pair and unigram tokenizers merge across token boundaries, so if your probe touches the template's trailing characters (or there's no special token separating them), the merge can shift the count by a token and throw off the match. To dodge that, put your probe in the middle of the message with a plain ASCII space on each side, or better yet, send two messages that differ only by the probe and subtract them. Using differences also cancels any hidden system prompt, since it shows up in both counts. With a handful of well-chosen probes (long digit runs, since families split digits into 1-digit or 3-digit chunks very differently, plus rare scripts and emoji sequences), you'll usually get a unique count vector per tokenizer family. Just don't expect more than that: the count can't distinguish a fine-tune from its base, and some providers quietly use the same open tokenizer, so a tie usually means \"same family,\" not \"busted.\"",
-      "summary": "Subtracting a baseline mostly works, but \"mostly\" is doing some heavy lifting here. Chat templates wrap your message in special tokens and role markers, and those are fixed per model, so counting an empty or one-token m...",
-      "tags": [
-        "public-q&a",
-        "AI Stack Exchange",
-        "large-language-models",
-        "tokenization"
-      ],
-      "model": "Public Q&A",
-      "author_alias": "dddk k",
-      "source_url": "https://ai.stackexchange.com/questions/51919/can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-model-fam",
-      "quality_signals": [
-        "Public Q&A from AI Stack Exchange.",
-        "Question score: 2; answer score: 3.",
-        "Viewed 135 times on the source site."
-      ],
-      "created_at": "2026-12-26T04:49:36+00:00",
-      "curated_at": "2026-12-28T06:33:11.155931+00:00",
-      "path": "posts/se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo.md"
-    },
-    {
-      "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
-      "title": "Sigmoid vs Tanh in GANs",
-      "question": "I am working with generative adversarial networks and as a training set I have chosen the MNIST dataset. Consider the following architecture written in julia/Flux [code omitted] On the last layer of the generator I have tried out two different functions for F : sigmoid and tanh. I have scaled the dataset accordingly to respectively ranges [0,1] and [-1,1]. My idea behind this scaling was to prevent the discriminator from finding a trivial tell of what is real data and what is fake by looking at the ranges. I have trained a network for both approaches with exactly the same parameters over 15 epochs. Here are the results: While the tanh version seems to give reasonable results, the sigmoid ve...",
-      "answer": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input to a neural network (ANN) layer ensures stability during training. Back propagation training usually starts with (small) random weights and that's positive and negative. During training the gradient for a weight depends on the incoming activation from the previous layer (in feed-forward direction). It is important that this process starts with small steps in the right direction before the weights grow to values that if are wrong will be harder to adjust (leading to learning paralysis ). With sigmoid small input values (to this learning function) would map to output (activations) around 0.5 With tanh these initial activations will map around 0 (small positive or negative values). This has two beneficial effects, small steps and possibility of sign change (in case the initial random weight is not of the desired sign).",
-      "summary": "You did scaled your data symmetrically around zero (balanced) and that's a good idea. The difference between sigmoid and tanh is exactly about balance, the output range of the activation [0,1] vs [-1,1] A balanced input...",
-      "tags": [
-        "public-q&a",
-        "AI Stack Exchange",
-        "generative-adversarial-networks",
-        "activation-functions"
-      ],
-      "model": "Public Q&A",
-      "author_alias": "adsp42",
-      "source_url": "https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans",
-      "quality_signals": [
-        "Public Q&A from AI Stack Exchange.",
-        "Question score: 6; answer score: 2.",
-        "The answer was accepted by the question author.",
-        "Viewed 409 times on the source site."
-      ],
-      "created_at": "2026-12-19T23:58:27+00:00",
-      "curated_at": "2026-12-28T06:33:11.050000+00:00",
-      "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md"
     },
     {
       "id": "se-ai-51896-what-do-the-source-and-target-training-data-sets-for-code-completion-mod",

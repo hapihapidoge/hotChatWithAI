@@ -1,6 +1,6 @@
 # How should an autonomous drone decide when to trust visual SLAM over GPS?
 
-Curated at: `2026-12-31T06:22:05.102431+00:00`
+Curated at: `2027-01-01T06:55:01.669317+00:00`
 Model: `Public Q&A`
 Author: `dddk k`
 Tags: `public-q&a, AI Stack Exchange, computer-vision, autonomous-vehicles, robotics, testing, ai-safety`
@@ -10,8 +10,8 @@ Source: https://ai.stackexchange.com/questions/51923/how-should-an-autonomous-dr
 ## Why It Is Good
 
 - Public Q&A from AI Stack Exchange.
-- Question score: 1; answer score: 1.
-- Viewed 34 times on the source site.
+- Question score: 1; answer score: 2.
+- Viewed 175 times on the source site.
 
 ## Question
 

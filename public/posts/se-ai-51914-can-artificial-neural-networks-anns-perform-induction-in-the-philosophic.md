@@ -1,6 +1,6 @@
 # Can artificial neural networks (ANNs) perform induction (in the philosophical/epistemological sense of the term)?
 
-Curated at: `2026-12-31T06:22:05.007544+00:00`
+Curated at: `2027-01-01T06:55:01.575660+00:00`
 Model: `Public Q&A`
 Author: `dddk k`
 Tags: `public-q&a, AI Stack Exchange, terminology, agi, philosophy, philosophy-of-mind, inductive-programming`
@@ -11,7 +11,7 @@ Source: https://ai.stackexchange.com/questions/51914/can-artificial-neural-netwo
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 1; answer score: 1.
-- Viewed 44 times on the source site.
+- Viewed 48 times on the source site.
 
 ## Question
 

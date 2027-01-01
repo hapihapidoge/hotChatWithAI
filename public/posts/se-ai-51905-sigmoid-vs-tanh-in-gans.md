@@ -1,6 +1,6 @@
 # Sigmoid vs Tanh in GANs
 
-Curated at: `2026-12-31T06:22:04.701192+00:00`
+Curated at: `2027-01-01T06:55:01.314043+00:00`
 Model: `Public Q&A`
 Author: `adsp42`
 Tags: `public-q&a, AI Stack Exchange, generative-adversarial-networks, activation-functions`
@@ -12,7 +12,7 @@ Source: https://ai.stackexchange.com/questions/51905/sigmoid-vs-tanh-in-gans
 - Public Q&A from AI Stack Exchange.
 - Question score: 6; answer score: 2.
 - The answer was accepted by the question author.
-- Viewed 429 times on the source site.
+- Viewed 430 times on the source site.
 
 ## Question
 

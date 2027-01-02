@@ -1,6 +1,6 @@
 # Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?
 
-Curated at: `2027-01-01T06:55:01.406954+00:00`
+Curated at: `2027-01-02T06:15:07.017096+00:00`
 Model: `Public Q&A`
 Author: `dddk k`
 Tags: `public-q&a, AI Stack Exchange, large-language-models, tokenization`
@@ -11,7 +11,7 @@ Source: https://ai.stackexchange.com/questions/51919/can-the-token-count-reporte
 
 - Public Q&A from AI Stack Exchange.
 - Question score: 3; answer score: 5.
-- Viewed 408 times on the source site.
+- Viewed 411 times on the source site.
 
 ## Question
 

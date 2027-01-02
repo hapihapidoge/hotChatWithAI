@@ -3,25 +3,25 @@
     "id": "se-ai-51923-how-should-an-autonomous-drone-decide-when-to-trust-visual-slam-over-gps",
     "title": "How should an autonomous drone decide when to trust visual SLAM over GPS?",
     "path": "posts/se-ai-51923-how-should-an-autonomous-drone-decide-when-to-trust-visual-slam-over-gps.md",
-    "curated_at": "2027-01-01T06:55:01.669317+00:00"
+    "curated_at": "2027-01-02T06:15:07.474592+00:00"
   },
   {
     "id": "se-ai-51914-can-artificial-neural-networks-anns-perform-induction-in-the-philosophic",
     "title": "Can artificial neural networks (ANNs) perform induction (in the philosophical/epistemological sense of the term)?",
     "path": "posts/se-ai-51914-can-artificial-neural-networks-anns-perform-induction-in-the-philosophic.md",
-    "curated_at": "2027-01-01T06:55:01.575660+00:00"
+    "curated_at": "2027-01-02T06:15:07.325476+00:00"
   },
   {
     "id": "se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo",
     "title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
     "path": "posts/se-ai-51919-can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-mo.md",
-    "curated_at": "2027-01-01T06:55:01.406954+00:00"
+    "curated_at": "2027-01-02T06:15:07.017096+00:00"
   },
   {
     "id": "se-ai-51905-sigmoid-vs-tanh-in-gans",
     "title": "Sigmoid vs Tanh in GANs",
     "path": "posts/se-ai-51905-sigmoid-vs-tanh-in-gans.md",
-    "curated_at": "2027-01-01T06:55:01.314043+00:00"
+    "curated_at": "2027-01-02T06:15:06.735101+00:00"
   },
   {
     "id": "se-ai-51902-how-can-a-gnn-learn-a-shared-semantic-representation-of-programs-across-",
